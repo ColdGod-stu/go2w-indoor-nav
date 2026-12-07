@@ -1,0 +1,12 @@
+{
+  "schema": "go2w/geometry/v1",
+  "reference_frame": "body",
+  "reference_origin": "FAST-LIO MID360 internal IMU; not chassis center",
+  "length_m": 0.72,
+  "width_m": 0.42,
+  "center_x_m": -0.161,
+  "center_y_m": 0.0,
+  "padding_m": 0.01,
+  "measurement_status": "provisional: user estimates lidar-to-front 0.20m and chassis length 0.70m; use requested 0.72x0.42 envelope",
+  "derivation": "center_x = lidar_in_IMU_x(-0.011) + front_distance(0.20) - measured_length(0.70)/2; lateral center unmeasured"
+}
